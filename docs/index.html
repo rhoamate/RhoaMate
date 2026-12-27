@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RhoaMate: free PoE 2 map reveal overlay and auto flask</title>
+<meta name="description" content="Free Windows overlay for Path of Exile 2: see the whole area map, follow routes to bosses, quests and exits, and let flasks and skills press by your rules.">
+<link rel="canonical" href="https://eyeauras.github.io/RhoaMate/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="RhoaMate: free PoE 2 map reveal overlay and auto flask">
+<meta property="og:description" content="See the whole area map in Path of Exile 2 and follow routes to bosses, quests and exits. Free.">
+<meta property="og:url" content="https://eyeauras.github.io/RhoaMate/">
+<meta property="og:image" content="https://eyeauras.github.io/RhoaMate/images/1-map-reveal.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"RhoaMate","applicationCategory":"GameApplication","operatingSystem":"Windows","url":"https://rhoa.bot/en/product/rhoamate","image":"https://eyeauras.github.io/RhoaMate/images/1-map-reveal.jpg","description":"Free overlay and helper for Path of Exile 2: map reveal with routes, auto flask, skill and dodge rules, monster health bars.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+<style>
+:root{color-scheme:dark;--bg:#0d0e14;--panel:#161822;--line:#2a2d3b;--text:#e9e9f0;--muted:#a5a7b8;--accent:#f9b04c;--route:#a9a2ea}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main,footer,nav{max-width:920px;margin:0 auto;padding:0 20px}
+nav{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;padding-top:20px;padding-bottom:20px}
+nav b{margin-right:auto;font-size:18px}
+nav a{color:var(--muted);text-decoration:none}
+nav a:hover,a:hover{color:var(--accent)}
+a{color:var(--route)}
+h1{font-size:clamp(30px,5.4vw,48px);line-height:1.12;margin:36px 0 16px;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:26px;line-height:1.25;margin:60px 0 12px;text-wrap:balance}
+h3{font-size:18px;margin:26px 0 4px}
+p{margin:0 0 14px;max-width:68ch}
+.lead{font-size:19px;color:var(--muted)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:24px 0 32px}
+.button{background:var(--accent);color:#1a1206;font-weight:650;text-decoration:none;padding:12px 22px;border-radius:8px}
+.button:hover{color:#1a1206;filter:brightness(1.08)}
+.actions span{color:var(--muted)}
+figure{margin:22px 0}
+img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line)}
+figcaption{color:var(--muted);font-size:15px;margin-top:8px}
+.scroll{overflow-x:auto;margin:18px 0}
+table{border-collapse:collapse;width:100%;min-width:460px}
+th,td{text-align:left;vertical-align:top;padding:11px 14px 11px 0;border-bottom:1px solid var(--line)}
+th{font-weight:600}
+thead th{color:var(--muted);font-size:15px}
+li{margin:6px 0;max-width:66ch}
+ul,ol{padding-left:22px}
+.warn{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 20px;margin:28px 0}
+.warn p{margin:0}
+footer{margin-top:64px;padding-top:22px;padding-bottom:40px;border-top:1px solid var(--line);color:var(--muted);font-size:15px}
+</style>
+</head>
+<body>
+<nav>
+<b>RhoaMate</b>
+<a href="https://rhoa.bot/en">rhoa.bot</a>
+<a href="https://rhoa.bot/en/docs">Docs</a>
+<a href="https://github.com/eyeauras/RhoaMate">GitHub</a>
+<a href="https://discord.gg/zMukebEG8C">Discord</a>
+</nav>
+<main>
+<h1>See the whole map in Path of Exile 2</h1>
+<p class="lead">RhoaMate is a free Windows overlay for PoE 2. It reveals the area you have just entered, draws the way to the boss, the quest and the exit, and presses flasks and skills by your rules.</p>
+<div class="actions">
+<a class="button" href="https://rhoa.bot/en/product/rhoamate">Download RhoaMate</a>
+<span>Free. No trial, no time limit, no license.</span>
+</div>
+<figure>
+<img src="images/1-map-reveal.jpg" width="1280" height="731" alt="Path of Exile 2 map reveal: the outline of the Grelwood and coloured routes to a reward, a quest target and an exit">
+<figcaption>The Grelwood right after entering. The lines lead to a reward, a quest target and the exits.</figcaption>
+</figure>
+
+<h2>What the map shows</h2>
+<p>Areas in Path of Exile 2 are built anew each time, so you normally have to search for the exit. RhoaMate draws the layout over the game's own map.</p>
+<div class="scroll"><table>
+<thead><tr><th scope="col">On the map</th><th scope="col">How it looks</th></tr></thead>
+<tbody>
+<tr><th scope="row">Walls and passages</th><td>An outline, including places you have not visited yet</td></tr>
+<tr><th scope="row">Quest target</th><td>An icon, a name and a line that leads to it</td></tr>
+<tr><th scope="row">Exits</th><td>With the name of the area they lead to</td></tr>
+<tr><th scope="row">Rare and unique monsters</th><td>Skulls, like on the game's own map</td></tr>
+<tr><th scope="row">Chests, shrines and ritual altars</th><td>Icons that disappear once you have used them</td></tr>
+</tbody></table></div>
+<p>Too many lines? Turn off the routes you don't need. The <a href="https://rhoa.bot/en/docs/guides/radar">map reveal guide</a> shows how.</p>
+
+<h2>Flasks, skills and dodge by your rules</h2>
+<p>Life and mana flasks work from the first launch. For skills you choose when to press: by health, mana, buffs, distance to the target or line of sight. A key is pressed only when the skill is ready and your character can act.</p>
+<figure>
+<img src="images/3-flask-rule.jpg" loading="lazy" width="1280" height="824" alt="A life flask rule in RhoaMate">
+<figcaption>A life flask rule. Skills and the dodge roll are set up the same way.</figcaption>
+</figure>
+<p>In towns and hideouts it does nothing by default, and <b>Insert</b> turns the automation on and off from inside the game. Step by step: <a href="https://rhoa.bot/en/docs/guides/auto-flask">auto flask and auto skills in PoE 2</a>.</p>
+
+<h2>Is it a macro, a helper or a bot?</h2>
+<div class="scroll"><table>
+<tbody>
+<tr><th scope="row">Macro</th><td>Presses keys when you start it. It does not see your character's state.</td></tr>
+<tr><th scope="row">RhoaMate</th><td>Watches health, mana and cooldowns and presses keys by your rules. You move and choose the fights.</td></tr>
+<tr><th scope="row">Bot</th><td>Plays without you. That is a different app, <a href="https://rhoa.bot/en/product/rhoabot-farm">RhoaBot Farm</a>, which is still in development. If you want a second character to follow you, see <a href="https://rhoa.bot/en/product/rhoabot-follow">RhoaBot Follow</a>.</td></tr>
+</tbody></table></div>
+
+<div class="warn"><p><b>This is against the game's rules.</b> Programs that interact with the game are forbidden by the <a href="https://www.pathofexile.com/developer/docs">third-party policy</a>, and an account can be closed for using them. Nobody can promise you that it is safe. Decide for yourself.</p></div>
+
+<h2>How to start</h2>
+<ol>
+<li>Download the archive from the <a href="https://rhoa.bot/en/product/rhoamate">RhoaMate page</a>, unpack it anywhere and run the app.</li>
+<li>Start Path of Exile 2 and enter the game with your character.</li>
+<li>Leave the town and open the map. RhoaMate has already connected by itself.</li>
+</ol>
+<p>The app updates itself. What changed in each build is in the <a href="https://rhoa.bot/en/docs/changelogs">patch notes</a>.</p>
+
+<h2>Questions</h2>
+<h3>Does map reveal work on Atlas maps?</h3>
+<p>Yes, and it is free there too.</p>
+<h3>Can I use only the map, without automation?</h3>
+<p>Yes. Press <b>Insert</b>: flasks and skills turn off, the map stays.</p>
+<h3>Where do I report a problem?</h3>
+<p>Open an <a href="https://github.com/eyeauras/RhoaMate/issues">issue on GitHub</a> or write on <a href="https://discord.gg/zMukebEG8C">Discord</a>.</p>
+</main>
+<footer>RhoaMate is not affiliated with or endorsed by Grinding Gear Games.</footer>
+</body>
+</html>
