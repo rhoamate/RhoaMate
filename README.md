@@ -4,7 +4,7 @@ RhoaMate is a free Windows app for Path of Exile 2. It reveals the area map, dra
 
 **Free. No trial, no time limit, no license.**
 
-### [Download RhoaMate](https://rhoa.bot/en/product/rhoamate/download) · [About](https://eyeauras.github.io/RhoaMate/) · [Docs](https://rhoa.bot/en/docs) · [Patch notes](https://rhoa.bot/en/docs/changelogs) · [Discord](https://discord.gg/zMukebEG8C)
+### [Download RhoaMate](https://rhoa.bot/en/product/rhoamate/download) · [Website](https://rhoamate.github.io/) · [Docs](https://rhoa.bot/en/docs) · [Patch notes](https://rhoa.bot/en/docs/changelogs) · [Discord](https://discord.gg/zMukebEG8C)
 
 ![Path of Exile 2 map reveal with routes drawn over the game map](images/1-map-reveal.jpg)
 
